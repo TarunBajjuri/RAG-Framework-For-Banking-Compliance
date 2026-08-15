@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RAG Framework for Banking Compliance
 
 A Retrieval-Augmented Generation system that grounds every compliance answer in a
@@ -130,3 +131,7 @@ python scripts/run_evaluation.py --eval-set data/processed/eval_set.jsonl
   role, retrieved source IDs, and the final answer — for regulator review.
 - **LLM client is provider-agnostic** — point it at a private enterprise LLM
   endpoint (OpenAI-compatible) to keep data in-VPC.
+=======
+# RAG-Framework-For-Banking-Compliance
+RAG system that answers banking compliance questions using the bank's own regulatory documents instead of guessing. It retrieves relevant passages via semantic + keyword search, then grounds every LLM answer in them with source citations — cutting manual search time and hallucination risk.
+>>>>>>> 521ca353aae0e095eb7e0239fc2bf148881c8c7a

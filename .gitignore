@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .venv/
 __pycache__/
 *.pyc
@@ -5,3 +6,16 @@ __pycache__/
 data/processed/chroma/
 data/processed/audit_log.jsonl
 data/raw/**/*.pdf
+=======
+.htaccess
+css.php
+rpc/
+sites/site*/admin/
+sites/site*/private/
+sites/site*/public/admin/
+sites/site*/public/setup/
+sites/site*/public/theme/
+textpattern/
+HISTORY.txt
+README.txt
+>>>>>>> 521ca353aae0e095eb7e0239fc2bf148881c8c7a
