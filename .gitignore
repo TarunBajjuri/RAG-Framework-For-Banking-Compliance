@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/processed/chroma/
+data/processed/audit_log.jsonl
+data/raw/**/*.pdf

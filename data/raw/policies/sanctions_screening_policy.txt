@@ -1,0 +1,12 @@
+DOCUMENT_ID: POL-SANC-2024-V1
+DOCUMENT_TITLE: Global Sanctions & OFAC Compliance Policy
+EFFECTIVE_DATE: 2024-02-01
+TARGET_AUDIENCE: Operations, Trade Finance, Compliance Operations
+
+1. SCREENING MANDATE
+All counterparty names, beneficiary details, and intermediary financial institutions involved in cross-border payments must be real-time screened against OFAC (Office of Foreign Assets Control), UN, EU, and UK sanction watchlists prior to transaction settlement.
+
+2. BLOCKED AND SUSPENDED TRANSACTIONS
+2.1. Any exact match or fuzzy match with a similarity score exceeding 85% must immediately freeze the underlying funds.
+2.2. The designated Compliance Officer must review the potential match within 2 business hours to determine if it is a false positive or a confirmed match.
+2.3. Confirmed matches must be reported to the relevant national authorities within 10 business days.

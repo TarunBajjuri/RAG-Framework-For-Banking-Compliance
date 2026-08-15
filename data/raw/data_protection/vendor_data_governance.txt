@@ -1,0 +1,11 @@
+DOCUMENT_ID: DP-VENDOR-2024-04
+DOCUMENT_TITLE: Third-Party Data Processing and API Access Policy
+REVISION: 1.2
+
+1. API ACCESS AND DATA EXFILTRATION CONTROLS
+1.1. External third-party vendors and fintech API partners are restricted from storing raw customer PII outside the bank's sovereign cloud boundaries.
+1.2. Any API endpoint transmitting sensitive payload data (e.g., account routing numbers, card numbers) must enforce TLS 1.3 encryption in transit and mutual TLS (mTLS) authentication.
+
+2. RIGHT TO AUDIT AND DATA DESTRUCTION
+2.1. Vendors must submit an annual SOC 2 Type II audit report to the Bank's Risk Management Team.
+2.2. Upon termination of vendor service contracts, vendors must issue a Certificate of Data Destruction confirming complete purge of customer records within 14 calendar days.

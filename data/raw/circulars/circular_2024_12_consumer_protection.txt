@@ -1,0 +1,11 @@
+DOCUMENT_ID: CIRC-2024-12
+DOCUMENT_TITLE: Fair Lending Guidelines and Algorithmic Bias Prevention
+ISSUER: Consumer Financial Protection Board
+EFFECTIVE_DATE: 2024-05-15
+
+SECTION 1: AI & ALGORITHMIC DECISION-MAKING
+1.1. Financial institutions utilizing automated machine learning models for credit scoring or loan approvals must perform quarterly algorithmic bias audits.
+1.2. Automated systems must not use protected attributes—including race, ethnicity, gender, marital status, or age—as explicit or proxy features in credit scoring algorithms.
+
+SECTION 2: ADVERSE ACTION NOTIFICATIONS
+If an applicant is denied credit or offered less favorable terms based on automated scoring systems, the institution must provide explicit, human-readable explanations specifying the top 4 contributing risk factors within 30 days.

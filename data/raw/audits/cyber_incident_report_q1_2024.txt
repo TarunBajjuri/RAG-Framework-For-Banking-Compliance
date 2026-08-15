@@ -1,0 +1,11 @@
+DOCUMENT_ID: AUD-2024-Q1-INCIDENT
+DOCUMENT_TITLE: Post-Incident Review: Phishing Campaign & Unauthorized Credential Access
+INCIDENT_DATE: February 12, 2024
+AUDITOR: Enterprise Information Security Division
+
+EXECUTIVE SUMMARY:
+On February 12, 2024, a targeted spear-phishing campaign resulted in compromised credentials for two staff accounts in the commercial lending division. The attackers gained read-only access to an internal network share containing 450 loan applications.
+
+KEY CORRECTION & DEFICIENCIES:
+1. System logs revealed that Hardware Token Multi-Factor Authentication (MFA) was disabled for one account due to an improper temporary administrative waiver.
+2. Remediation required immediate revocation of session tokens, mandatory password resets across all lending personnel, and enforced hardware-key MFA policies system-wide.
